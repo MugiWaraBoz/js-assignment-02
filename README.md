@@ -1,1 +1,1 @@
-# js-assignment-02
+JavaScript API Final Assignment for Phitron
